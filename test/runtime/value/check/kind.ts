@@ -1,5 +1,5 @@
-import { Value } from '@sinclair/typebox/value'
-import { TypeRegistry, Type, Kind, TSchema } from '@sinclair/typebox'
+import { Value } from '@alkdev/typebox/value'
+import { TypeRegistry, Type, Kind, TSchema } from '@alkdev/typebox'
 import { Assert } from '../../assert'
 
 describe('value/check/Kind', () => {

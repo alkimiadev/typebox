@@ -1,3 +1,3 @@
-import * as Syntax from '@sinclair/typebox/syntax'
+import * as Syntax from '@alkdev/typebox/syntax'
 
 console.log(Syntax)

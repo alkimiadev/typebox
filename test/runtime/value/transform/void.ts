@@ -1,6 +1,6 @@
 import { Assert } from '../../assert'
-import { Value } from '@sinclair/typebox/value'
-import { Type } from '@sinclair/typebox'
+import { Value } from '@alkdev/typebox/value'
+import { Type } from '@alkdev/typebox'
 
 describe('value/transform/Void', () => {
   // --------------------------------------------------------

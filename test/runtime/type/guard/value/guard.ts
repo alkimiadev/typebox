@@ -1,5 +1,5 @@
 import { Assert } from '../../../assert/index'
-import { ValueGuard } from '@sinclair/typebox'
+import { ValueGuard } from '@alkdev/typebox'
 
 describe('type/ValueGuard', () => {
   // -----------------------------------------------------

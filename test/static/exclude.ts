@@ -1,4 +1,4 @@
-import { Type, TLiteral, TUnion } from '@sinclair/typebox'
+import { Type, TLiteral, TUnion } from '@alkdev/typebox'
 import { Expect } from './assert'
 
 {

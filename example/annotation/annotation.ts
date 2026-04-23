@@ -1,6 +1,6 @@
 /*--------------------------------------------------------------------------
 
-@sinclair/typebox
+@alkdev/typebox
 
 The MIT License (MIT)
 
@@ -26,7 +26,7 @@ THE SOFTWARE.
 
 ---------------------------------------------------------------------------*/
 
-import * as Types from '@sinclair/typebox'
+import * as Types from '@alkdev/typebox'
 
 // -------------------------------------------------------------------
 // Annotation

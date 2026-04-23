@@ -1,7 +1,7 @@
-import { TypeGuard } from '@sinclair/typebox'
-import { Value } from '@sinclair/typebox/value'
+import { TypeGuard } from '@alkdev/typebox'
+import { Value } from '@alkdev/typebox/value'
 
-import { TSchema } from '@sinclair/typebox'
+import { TSchema } from '@alkdev/typebox'
 import addFormats from 'ajv-formats'
 import Ajv, { AnySchema } from 'ajv/dist/2019'
 

@@ -1,5 +1,5 @@
-import { TypeSystemPolicy } from '@sinclair/typebox/system'
-import { Type } from '@sinclair/typebox'
+import { TypeSystemPolicy } from '@alkdev/typebox/system'
+import { Type } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 describe('system/TypeSystemPolicy/InstanceMode', () => {

@@ -1,5 +1,5 @@
-import { Value, AssertError } from '@sinclair/typebox/value'
-import { Type } from '@sinclair/typebox'
+import { Value, AssertError } from '@alkdev/typebox/value'
+import { Type } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 describe('value/Assert', () => {

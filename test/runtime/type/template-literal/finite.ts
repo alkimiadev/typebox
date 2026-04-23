@@ -1,4 +1,4 @@
-import { TemplateLiteralParse, IsTemplateLiteralExpressionFinite, PatternString, PatternBoolean, PatternNumber } from '@sinclair/typebox'
+import { TemplateLiteralParse, IsTemplateLiteralExpressionFinite, PatternString, PatternBoolean, PatternNumber } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 describe('type/template-literal/IsTemplateLiteralExpressionFinite', () => {

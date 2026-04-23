@@ -1,3 +1,3 @@
-import * as Errors from '@sinclair/typebox/errors'
+import * as Errors from '@alkdev/typebox/errors'
 
 console.log(Errors)

@@ -1,4 +1,4 @@
-import { Value, Edit } from '@sinclair/typebox/value'
+import { Value, Edit } from '@alkdev/typebox/value'
 import { Assert } from '../../assert/index'
 
 // -----------------------------------------------------------------

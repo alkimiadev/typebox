@@ -1,5 +1,5 @@
-import { TypeSystem } from '@sinclair/typebox/system'
-import { Type, OptionalKind, ReadonlyKind } from '@sinclair/typebox'
+import { TypeSystem } from '@alkdev/typebox/system'
+import { Type, OptionalKind, ReadonlyKind } from '@alkdev/typebox'
 import { Ok, Fail } from './validate'
 import { strictEqual } from 'assert'
 

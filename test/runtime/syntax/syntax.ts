@@ -1,6 +1,6 @@
-import { TypeGuard } from '@sinclair/typebox'
-import { Type } from '@sinclair/typebox'
-import { Syntax } from '@sinclair/typebox/syntax'
+import { TypeGuard } from '@alkdev/typebox'
+import { Type } from '@alkdev/typebox'
+import { Syntax } from '@alkdev/typebox/syntax'
 import { Assert } from '../assert/index'
 
 // prettier-ignore

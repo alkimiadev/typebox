@@ -1,4 +1,4 @@
-import { Value } from '@sinclair/typebox/value'
+import { Value } from '@alkdev/typebox/value'
 import { Assert } from '../../assert/index'
 
 describe('value/delta/Patch', () => {

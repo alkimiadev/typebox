@@ -1,5 +1,5 @@
-import { TypeRegistry, Type, Kind, TSchema } from '@sinclair/typebox'
-import { TypeCompiler } from '@sinclair/typebox/compiler'
+import { TypeRegistry, Type, Kind, TSchema } from '@alkdev/typebox'
+import { TypeCompiler } from '@alkdev/typebox/compiler'
 import { Ok, Fail } from './validate'
 import { Assert } from '../assert'
 

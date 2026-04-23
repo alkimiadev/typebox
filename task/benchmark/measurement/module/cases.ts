@@ -1,4 +1,4 @@
-import { Type } from '@sinclair/typebox'
+import { Type } from '@alkdev/typebox'
 
 export namespace Cases {
   export const Literal_String = Type.Literal('hello')

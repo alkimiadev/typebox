@@ -1,5 +1,5 @@
-import { TypeGuard, PatternNumberExact, PatternStringExact, PatternString, PatternNumber } from '@sinclair/typebox'
-import { Type } from '@sinclair/typebox'
+import { TypeGuard, PatternNumberExact, PatternStringExact, PatternString, PatternNumber } from '@alkdev/typebox'
+import { Type } from '@alkdev/typebox'
 import { Assert } from '../../../assert/index'
 
 describe('guard/type/TRecursive', () => {

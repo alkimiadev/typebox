@@ -1,4 +1,4 @@
-import { Hash } from '@sinclair/typebox/value'
+import { Hash } from '@alkdev/typebox/value'
 import { Assert } from '../../assert/index'
 
 describe('value/hash/Hash', () => {

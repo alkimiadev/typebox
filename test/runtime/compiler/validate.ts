@@ -1,6 +1,6 @@
-import { TypeCompiler } from '@sinclair/typebox/compiler'
-import { Value } from '@sinclair/typebox/value'
-import { TSchema, FormatRegistry } from '@sinclair/typebox'
+import { TypeCompiler } from '@alkdev/typebox/compiler'
+import { Value } from '@alkdev/typebox/value'
+import { TSchema, FormatRegistry } from '@alkdev/typebox'
 
 // -------------------------------------------------------------------------
 // Test Formats: https://github.com/ajv-validator/ajv-formats/blob/master/src/formats.ts

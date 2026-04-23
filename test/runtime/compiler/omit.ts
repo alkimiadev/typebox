@@ -1,4 +1,4 @@
-import { Type, Kind } from '@sinclair/typebox'
+import { Type, Kind } from '@alkdev/typebox'
 import { Ok, Fail } from './validate'
 import { deepEqual, strictEqual } from 'assert'
 

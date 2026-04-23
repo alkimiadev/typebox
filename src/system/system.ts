@@ -1,6 +1,6 @@
 /*--------------------------------------------------------------------------
 
-@sinclair/typebox/system
+@alkdev/typebox/system
 
 The MIT License (MIT)
 

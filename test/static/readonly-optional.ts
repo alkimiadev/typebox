@@ -1,5 +1,5 @@
 import { Expect } from './assert'
-import { Type, TSchema, TReadonlyOptional } from '@sinclair/typebox'
+import { Type, TSchema, TReadonlyOptional } from '@alkdev/typebox'
 
 {
   const T = Type.Object({

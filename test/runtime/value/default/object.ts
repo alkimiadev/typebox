@@ -1,5 +1,5 @@
-import { Value } from '@sinclair/typebox/value'
-import { Type, CloneType } from '@sinclair/typebox'
+import { Value } from '@alkdev/typebox/value'
+import { Type, CloneType } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 describe('value/default/Object', () => {

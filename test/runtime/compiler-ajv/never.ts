@@ -1,4 +1,4 @@
-import { Type } from '@sinclair/typebox'
+import { Type } from '@alkdev/typebox'
 import { Fail } from './validate'
 
 describe('compiler-ajv/Never', () => {

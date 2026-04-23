@@ -1,5 +1,5 @@
 import { Expect } from './assert'
-import { Type } from '@sinclair/typebox'
+import { Type } from '@alkdev/typebox'
 
 Expect(Type.Lowercase(Type.Literal('HELLO'))).ToStatic<'hello'>()
 

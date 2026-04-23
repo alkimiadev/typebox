@@ -1,5 +1,5 @@
 import { Expect } from './assert'
-import { Type, Static } from '@sinclair/typebox'
+import { Type, Static } from '@alkdev/typebox'
 
 // ------------------------------------------------------------------
 // Enum 1

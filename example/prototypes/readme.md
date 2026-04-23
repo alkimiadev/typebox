@@ -86,7 +86,7 @@ type A = typeof A extends { foo: number } ? true : false // true: foo property i
 ## Recursive Map
 The Recursive Map type enables deep structural remapping of a type and it's internal constituents. This type accepts a TSchema type and a mapping type function (expressed via HKT). The HKT is applied when traversing the type and it's interior. The mapping HKT can apply conditional tests to each visited type to remap into a new form. The following augments a schematic via Options, and conditionally remaps any schema with an default annotation to make it optional. 
 ```typescript
-import { Type, TOptional, Static, TSchema } from '@sinclair/typebox'
+import { Type, TOptional, Static, TSchema } from '@alkdev/typebox'
 
 import { TRecursiveMap, TMappingType, Options } from './prototypes'
 

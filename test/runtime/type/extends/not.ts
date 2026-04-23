@@ -1,4 +1,4 @@
-import { Type, ExtendsCheck, ExtendsResult } from '@sinclair/typebox'
+import { Type, ExtendsCheck, ExtendsResult } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 // ---------------------------------------------------------------------------

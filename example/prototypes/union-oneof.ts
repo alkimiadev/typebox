@@ -1,6 +1,6 @@
 /*--------------------------------------------------------------------------
 
-@sinclair/typebox/prototypes
+@alkdev/typebox/prototypes
 
 The MIT License (MIT)
 
@@ -26,8 +26,8 @@ THE SOFTWARE.
 
 ---------------------------------------------------------------------------*/
 
-import { TypeRegistry, Kind, Static, TSchema, SchemaOptions } from '@sinclair/typebox'
-import { Value } from '@sinclair/typebox/value'
+import { TypeRegistry, Kind, Static, TSchema, SchemaOptions } from '@alkdev/typebox'
+import { Value } from '@alkdev/typebox/value'
 
 // -------------------------------------------------------------------------------------
 // TUnionOneOf

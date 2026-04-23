@@ -1,5 +1,5 @@
-import { TSchema, TypeGuard } from '@sinclair/typebox'
-import { Type } from '@sinclair/typebox'
+import { TSchema, TypeGuard } from '@alkdev/typebox'
+import { Type } from '@alkdev/typebox'
 import { Assert } from '../../../assert/index'
 
 describe('guard/type/TUnion', () => {

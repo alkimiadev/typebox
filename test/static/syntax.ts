@@ -1,5 +1,5 @@
 import { Expect } from './assert'
-import { Syntax } from '@sinclair/typebox/syntax'
+import { Syntax } from '@alkdev/typebox/syntax'
 
 // prettier-ignore
 {

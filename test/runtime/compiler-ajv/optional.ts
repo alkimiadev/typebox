@@ -1,5 +1,5 @@
 import { strictEqual } from 'assert'
-import { Type } from '@sinclair/typebox'
+import { Type } from '@alkdev/typebox'
 import { Ok } from './validate'
 
 describe('compiler-ajv/Optional', () => {

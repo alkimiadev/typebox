@@ -1,5 +1,5 @@
-import { TypeGuard } from '@sinclair/typebox'
-import { Type, CloneType } from '@sinclair/typebox'
+import { TypeGuard } from '@alkdev/typebox'
+import { Type, CloneType } from '@alkdev/typebox'
 import { Assert } from '../../../assert/index'
 
 describe('guard/type/TRef', () => {

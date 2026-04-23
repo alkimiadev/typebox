@@ -1,4 +1,4 @@
-import { FormatRegistry } from '@sinclair/typebox'
+import { FormatRegistry } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 describe('type/registry/Format', () => {

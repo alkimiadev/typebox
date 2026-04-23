@@ -1,3 +1,3 @@
-import { Value } from '@sinclair/typebox/value'
+import { Value } from '@alkdev/typebox/value'
 
 console.log(Value)

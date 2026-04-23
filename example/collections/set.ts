@@ -1,6 +1,6 @@
 /*--------------------------------------------------------------------------
 
-@sinclair/typebox/collections
+@alkdev/typebox/collections
 
 The MIT License (MIT)
 
@@ -26,9 +26,9 @@ THE SOFTWARE.
 
 ---------------------------------------------------------------------------*/
 
-import { TypeCheck, TypeCompiler, ValueError } from '@sinclair/typebox/compiler'
-import { TSchema, Static, TypeBoxError } from '@sinclair/typebox'
-import { Value } from '@sinclair/typebox/value'
+import { TypeCheck, TypeCompiler, ValueError } from '@alkdev/typebox/compiler'
+import { TSchema, Static, TypeBoxError } from '@alkdev/typebox'
+import { Value } from '@alkdev/typebox/value'
 
 // ----------------------------------------------------------------
 // Errors

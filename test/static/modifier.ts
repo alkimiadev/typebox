@@ -1,5 +1,5 @@
 import { Expect } from './assert'
-import { Type, TSchema } from '@sinclair/typebox'
+import { Type, TSchema } from '@alkdev/typebox'
 
 // Asserts combinatory modifiers
 {

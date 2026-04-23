@@ -2,7 +2,7 @@
 // No Longer Supported
 // ---------------------------------------------------
 
-// import { Type } from '@sinclair/typebox'
+// import { Type } from '@alkdev/typebox'
 // import { Ok, Fail } from './validate'
 
 // ----------------------------------------------------

@@ -1,5 +1,5 @@
-import { TypeGuard } from '@sinclair/typebox'
-import { Type, CloneType, TemplateLiteralGenerate } from '@sinclair/typebox'
+import { TypeGuard } from '@alkdev/typebox'
+import { Type, CloneType, TemplateLiteralGenerate } from '@alkdev/typebox'
 import { Assert } from '../../../assert/index'
 
 describe('guard/type/TTemplateLiteral', () => {

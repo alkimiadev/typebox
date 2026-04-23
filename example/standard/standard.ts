@@ -1,6 +1,6 @@
 /*--------------------------------------------------------------------------
 
-@sinclair/typebox/standard-schema
+@alkdev/typebox/standard-schema
 
 The MIT License (MIT)
 
@@ -26,8 +26,8 @@ THE SOFTWARE.
 
 ---------------------------------------------------------------------------*/
 
-import { AssertError, Value, ValueError, ValueErrorType } from '@sinclair/typebox/value'
-import { TSchema, StaticDecode, CloneType } from '@sinclair/typebox'
+import { AssertError, Value, ValueError, ValueErrorType } from '@alkdev/typebox/value'
+import { TSchema, StaticDecode, CloneType } from '@alkdev/typebox'
 
 // ------------------------------------------------------------------
 // StandardSchema

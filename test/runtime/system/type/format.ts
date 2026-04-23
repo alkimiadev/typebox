@@ -1,7 +1,7 @@
 import { Ok, Fail } from '../../compiler/validate'
 import { Assert } from '../../assert/index'
-import { TypeSystem } from '@sinclair/typebox/system'
-import { Type, FormatRegistry } from '@sinclair/typebox'
+import { TypeSystem } from '@alkdev/typebox/system'
+import { Type, FormatRegistry } from '@alkdev/typebox'
 
 describe('system/TypeSystem/Format', () => {
   it('Should create and validate a format', () => {

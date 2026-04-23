@@ -1,4 +1,4 @@
-import * as Type from '@sinclair/typebox'
+import * as Type from '@alkdev/typebox'
 import { Assert } from '../../assert'
 
 describe('type/sets', () => {

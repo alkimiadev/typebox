@@ -1,5 +1,5 @@
 import { Expect } from './assert'
-import { Type, TOptional, TObject, TUnion, TIntersect, TNumber, TString, TBoolean } from '@sinclair/typebox'
+import { Type, TOptional, TObject, TUnion, TIntersect, TNumber, TString, TBoolean } from '@alkdev/typebox'
 
 // ----------------------------------------------------------------------------
 // Overlapping - Non Varying

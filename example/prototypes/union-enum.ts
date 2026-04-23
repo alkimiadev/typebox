@@ -1,6 +1,6 @@
 /*--------------------------------------------------------------------------
 
-@sinclair/typebox/prototypes
+@alkdev/typebox/prototypes
 
 The MIT License (MIT)
 
@@ -26,7 +26,7 @@ THE SOFTWARE.
 
 ---------------------------------------------------------------------------*/
 
-import { TypeRegistry, Kind, TSchema, SchemaOptions } from '@sinclair/typebox'
+import { TypeRegistry, Kind, TSchema, SchemaOptions } from '@alkdev/typebox'
 
 // -------------------------------------------------------------------------------------
 // TUnionEnum

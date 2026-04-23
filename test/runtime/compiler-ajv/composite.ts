@@ -1,4 +1,4 @@
-import { Type } from '@sinclair/typebox'
+import { Type } from '@alkdev/typebox'
 import { Assert } from '../assert'
 import { Ok, Fail } from './validate'
 

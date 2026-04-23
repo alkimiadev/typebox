@@ -1,5 +1,5 @@
-import { TypeGuard, PatternNumberExact, PatternStringExact, PatternString, PatternNeverExact } from '@sinclair/typebox'
-import { Type } from '@sinclair/typebox'
+import { TypeGuard, PatternNumberExact, PatternStringExact, PatternString, PatternNeverExact } from '@alkdev/typebox'
+import { Type } from '@alkdev/typebox'
 import { Assert } from '../../../assert/index'
 
 describe('guard/kind/TRecord', () => {

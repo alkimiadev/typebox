@@ -1,6 +1,6 @@
 import { Expect } from './assert'
-import { Type, Static } from '@sinclair/typebox'
-import * as Types from '@sinclair/typebox'
+import { Type, Static } from '@alkdev/typebox'
+import * as Types from '@alkdev/typebox'
 {
   const T = Type.Partial(
     Type.Object({

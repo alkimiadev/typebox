@@ -1,7 +1,7 @@
-import { IsAsyncIterator, IsIterator, IsFunction, IsSymbol, IsDate } from '@sinclair/typebox/value'
-import { TSchema, StaticDecode, StaticEncode } from '@sinclair/typebox'
-import { TypeCompiler } from '@sinclair/typebox/compiler'
-import { Value } from '@sinclair/typebox/value'
+import { IsAsyncIterator, IsIterator, IsFunction, IsSymbol, IsDate } from '@alkdev/typebox/value'
+import { TSchema, StaticDecode, StaticEncode } from '@alkdev/typebox'
+import { TypeCompiler } from '@alkdev/typebox/compiler'
+import { Value } from '@alkdev/typebox/value'
 import { Assert } from '../../assert/index'
 
 function AssertSame(actual: unknown, expect: unknown) {

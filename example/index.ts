@@ -1,8 +1,8 @@
-import { TypeSystem } from '@sinclair/typebox/system'
-import { TypeCompiler } from '@sinclair/typebox/compiler'
-import { Value, ValuePointer } from '@sinclair/typebox/value'
-import { Type, TypeGuard, Kind, Static, TSchema } from '@sinclair/typebox'
-import { Syntax } from '@sinclair/typebox/syntax'
+import { TypeSystem } from '@alkdev/typebox/system'
+import { TypeCompiler } from '@alkdev/typebox/compiler'
+import { Value, ValuePointer } from '@alkdev/typebox/value'
+import { Type, TypeGuard, Kind, Static, TSchema } from '@alkdev/typebox'
+import { Syntax } from '@alkdev/typebox/syntax'
 
 // -----------------------------------------------------------
 // Create: Type

@@ -1,4 +1,4 @@
-import { TemplateLiteralParse, TemplateLiteralExpressionGenerate } from '@sinclair/typebox'
+import { TemplateLiteralParse, TemplateLiteralExpressionGenerate } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 describe('type/template-literal/TemplateLiteralExpressionGenerate', () => {

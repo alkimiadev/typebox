@@ -1,4 +1,4 @@
-import { TypeGuard, Type, Kind, TransformKind } from '@sinclair/typebox'
+import { TypeGuard, Type, Kind, TransformKind } from '@alkdev/typebox'
 import { Assert } from '../../../assert/index'
 
 describe('guard/type/TOmit', () => {

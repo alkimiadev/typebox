@@ -1,6 +1,6 @@
 /*--------------------------------------------------------------------------
 
-@sinclair/typebox/typedef
+@alkdev/typebox/typedef
 
 The MIT License (MIT)
 
@@ -26,8 +26,8 @@ THE SOFTWARE.
 
 ---------------------------------------------------------------------------*/
 
-import { SetErrorFunction, DefaultErrorFunction } from '@sinclair/typebox/errors'
-import * as Types from '@sinclair/typebox/type'
+import { SetErrorFunction, DefaultErrorFunction } from '@alkdev/typebox/errors'
+import * as Types from '@alkdev/typebox/type'
 
 // --------------------------------------------------------------------------
 // Metadata

@@ -1,6 +1,6 @@
 import { Ok, Fail } from '../../compiler/validate'
-import { TypeSystem } from '@sinclair/typebox/system'
-import { TypeRegistry } from '@sinclair/typebox'
+import { TypeSystem } from '@alkdev/typebox/system'
+import { TypeRegistry } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 describe('system/TypeSystem/Type', () => {

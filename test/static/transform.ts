@@ -1,6 +1,6 @@
-import { Type, TSchema, Static, StaticDecode, TObject, TNumber } from '@sinclair/typebox'
-import { TypeCheck } from '@sinclair/typebox/compiler'
-import { Value } from '@sinclair/typebox/value'
+import { Type, TSchema, Static, StaticDecode, TObject, TNumber } from '@alkdev/typebox'
+import { TypeCheck } from '@alkdev/typebox/compiler'
+import { Value } from '@alkdev/typebox/value'
 
 import { Expect } from './assert'
 {

@@ -1,5 +1,5 @@
-import { Errors } from '@sinclair/typebox/errors'
-import { TSchema } from '@sinclair/typebox'
+import { Errors } from '@alkdev/typebox/errors'
+import { TSchema } from '@alkdev/typebox'
 
 /** Resolves errors */
 export function Resolve<T extends TSchema>(schema: T, value: unknown) {

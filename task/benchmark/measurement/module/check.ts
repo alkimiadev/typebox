@@ -1,8 +1,8 @@
 import { Cases } from './cases'
 import { Benchmark } from './benchmark'
-import { TypeCompiler } from '@sinclair/typebox/compiler'
-import { TSchema, TypeGuard } from '@sinclair/typebox'
-import { Value } from '@sinclair/typebox/value'
+import { TypeCompiler } from '@alkdev/typebox/compiler'
+import { TSchema, TypeGuard } from '@alkdev/typebox'
+import { Value } from '@alkdev/typebox/value'
 
 import Ajv from 'ajv'
 

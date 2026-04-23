@@ -1,4 +1,4 @@
-import { TemplateLiteralParse } from '@sinclair/typebox'
+import { TemplateLiteralParse } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 describe('type/template-literal/TemplateLiteralParser', () => {

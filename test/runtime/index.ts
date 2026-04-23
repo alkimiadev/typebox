@@ -1,4 +1,4 @@
-import { TypeSystemPolicy } from '@sinclair/typebox/system'
+import { TypeSystemPolicy } from '@alkdev/typebox/system'
 
 // ------------------------------------------------------------------
 // InstanceMode: Freeze (Detect Unintended Side Effects)

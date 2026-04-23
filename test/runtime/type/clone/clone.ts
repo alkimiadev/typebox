@@ -2,7 +2,7 @@
 // $id deletion was omitted from 0.26.0 to reduce complexity overhead.
 // --------------------------------------------------------------------
 
-// import { Type } from '@sinclair/typebox'
+// import { Type } from '@alkdev/typebox'
 // import { Assert } from '../../assert'
 
 // describe('type/Clone', () => {

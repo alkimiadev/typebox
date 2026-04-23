@@ -1,7 +1,7 @@
 import { Cases } from './cases'
 import { Benchmark } from './benchmark'
-import { TypeCompiler } from '@sinclair/typebox/compiler'
-import { TSchema, TypeGuard } from '@sinclair/typebox'
+import { TypeCompiler } from '@alkdev/typebox/compiler'
+import { TSchema, TypeGuard } from '@alkdev/typebox'
 import Ajv from 'ajv'
 
 const ajv = new Ajv() // ensure single instance

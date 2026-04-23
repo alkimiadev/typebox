@@ -1,6 +1,6 @@
 /*--------------------------------------------------------------------------
 
-@sinclair/typebox/prototypes
+@alkdev/typebox/prototypes
 
 The MIT License (MIT)
 
@@ -26,7 +26,7 @@ THE SOFTWARE.
 
 ---------------------------------------------------------------------------*/
 
-import { TSchema, CloneType } from '@sinclair/typebox'
+import { TSchema, CloneType } from '@alkdev/typebox'
 
 // prettier-ignore
 export type TOptions<Type extends TSchema, Options extends Record<PropertyKey, unknown>> = (

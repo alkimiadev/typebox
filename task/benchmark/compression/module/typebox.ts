@@ -1,3 +1,3 @@
-import { Type } from '@sinclair/typebox'
+import { Type } from '@alkdev/typebox'
 
 const T = Type.String()

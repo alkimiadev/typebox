@@ -1,3 +1,3 @@
-import { TypeCompiler } from '@sinclair/typebox/compiler'
+import { TypeCompiler } from '@alkdev/typebox/compiler'
 
 console.log(TypeCompiler)

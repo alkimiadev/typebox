@@ -1,6 +1,6 @@
 import { Ok } from '../../compiler/validate'
-import { TypeSystemPolicy } from '@sinclair/typebox/system'
-import { Type } from '@sinclair/typebox'
+import { TypeSystemPolicy } from '@alkdev/typebox/system'
+import { Type } from '@alkdev/typebox'
 
 describe('system/TypeSystemPolicy/AllowNullVoid', () => {
   beforeEach(() => {

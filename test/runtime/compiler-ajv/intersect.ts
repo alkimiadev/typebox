@@ -1,4 +1,4 @@
-import { Type, Static } from '@sinclair/typebox'
+import { Type, Static } from '@alkdev/typebox'
 import { Ok, Fail } from './validate'
 
 describe('compiler-ajv/Intersect', () => {

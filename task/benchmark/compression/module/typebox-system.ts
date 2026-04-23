@@ -1,3 +1,3 @@
-import { TypeSystem } from '@sinclair/typebox/system'
+import { TypeSystem } from '@alkdev/typebox/system'
 
 console.log(TypeSystem)

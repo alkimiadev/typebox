@@ -12,7 +12,7 @@ License MIT
 
 ## Usage
 
-TypeBox currently doesn't publish TypeDef as part of the mainline package. However the TypeDef functionality is written to be a standalone module you can copy into your project. You will also need `@sinclair/typebox` installed. You can obtain the `typedef` module from `example/typedef/typedef.ts` contained within this repository. 
+TypeBox currently doesn't publish TypeDef as part of the mainline package. However the TypeDef functionality is written to be a standalone module you can copy into your project. You will also need `@alkdev/typebox` installed. You can obtain the `typedef` module from `example/typedef/typedef.ts` contained within this repository. 
 
 ```typescript
 import { Type, Static } from './typedef'
@@ -245,8 +245,8 @@ TypeDef types are partially supported with the `TypeCompiler` and `Value` checki
 The following is TypeDef used with TypeBox's type checking infrastructure.
 
 ```typescript
-import { TypeCompiler } from '@sinclair/typebox/compiler'
-import { Value } from '@sinclair/typebox/value'
+import { TypeCompiler } from '@alkdev/typebox/compiler'
+import { Value } from '@alkdev/typebox/value'
 
 const T = Type.Struct({
   x: Type.Float32(),

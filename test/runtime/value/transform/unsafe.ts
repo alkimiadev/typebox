@@ -1,7 +1,7 @@
 import * as Encoder from './_encoder'
 import { Assert } from '../../assert'
-import { Value } from '@sinclair/typebox/value'
-import { Type, Kind, TypeRegistry } from '@sinclair/typebox'
+import { Value } from '@alkdev/typebox/value'
+import { Type, Kind, TypeRegistry } from '@alkdev/typebox'
 
 describe('value/transform/Unsafe', () => {
   // --------------------------------------------------------

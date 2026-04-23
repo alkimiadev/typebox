@@ -1,4 +1,4 @@
-import { ValuePointer } from '@sinclair/typebox/value'
+import { ValuePointer } from '@alkdev/typebox/value'
 import { Assert } from '../../assert/index'
 
 describe('value/pointer/Pointer', () => {

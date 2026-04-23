@@ -1,7 +1,7 @@
 
 /*--------------------------------------------------------------------------
 
-@sinclair/typebox/prototypes
+@alkdev/typebox/prototypes
 
 The MIT License (MIT)
 
@@ -27,9 +27,9 @@ THE SOFTWARE.
 
 ---------------------------------------------------------------------------*/
 
-import { Static, Kind, TSchema, TObject, SchemaOptions, CreateType, TLiteral, TypeRegistry, ValueGuard, KindGuard, TUnion } from '@sinclair/typebox'
+import { Static, Kind, TSchema, TObject, SchemaOptions, CreateType, TLiteral, TypeRegistry, ValueGuard, KindGuard, TUnion } from '@alkdev/typebox'
 import { GetErrorFunction, SetErrorFunction } from 'src/errors/function'
-import { Value } from '@sinclair/typebox/value'
+import { Value } from '@alkdev/typebox/value'
 
 // ------------------------------------------------------------------
 // DiscriminatedUnionError

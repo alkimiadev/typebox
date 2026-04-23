@@ -8,7 +8,7 @@ The following example augments a TypeBox schema with the required `~standard` in
 
 ```typescript
 import { StandardSchema } from './standard'
-import { Type } from '@sinclair/typebox'
+import { Type } from '@alkdev/typebox'
 
 const T = StandardSchema(Type.Object({     // const A = {
   x: Type.Number(),                        //   (non-enumerable) '~standard': { 

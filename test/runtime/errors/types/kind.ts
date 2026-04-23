@@ -1,5 +1,5 @@
-import { TypeRegistry, Kind, TSchema } from '@sinclair/typebox'
-import { ValueErrorType } from '@sinclair/typebox/errors'
+import { TypeRegistry, Kind, TSchema } from '@alkdev/typebox'
+import { ValueErrorType } from '@alkdev/typebox/errors'
 import { Resolve } from './resolve'
 import { Assert } from '../../assert'
 

@@ -1,5 +1,5 @@
-import { Type } from '@sinclair/typebox'
-import { Errors } from '@sinclair/typebox/errors'
+import { Type } from '@alkdev/typebox'
+import { Errors } from '@alkdev/typebox/errors'
 import { Assert } from '../../assert'
 
 describe('errors/ValueErrorIterator', () => {

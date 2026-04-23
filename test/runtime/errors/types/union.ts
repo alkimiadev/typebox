@@ -1,5 +1,5 @@
-import { Type } from '@sinclair/typebox'
-import { ValueErrorIterator, ValueErrorType } from '@sinclair/typebox/errors'
+import { Type } from '@alkdev/typebox'
+import { ValueErrorIterator, ValueErrorType } from '@alkdev/typebox/errors'
 import { Resolve } from './resolve'
 import { Assert } from '../../assert'
 

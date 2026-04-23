@@ -1,4 +1,4 @@
-import { JavaScriptTypeBuilder } from '@sinclair/typebox'
+import { JavaScriptTypeBuilder } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 const Type = new JavaScriptTypeBuilder()

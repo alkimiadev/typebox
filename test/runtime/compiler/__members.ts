@@ -1,5 +1,5 @@
-import { TypeCompiler } from '@sinclair/typebox/compiler'
-import { Type, TypeGuard, ValueGuard } from '@sinclair/typebox'
+import { TypeCompiler } from '@alkdev/typebox/compiler'
+import { Type, TypeGuard, ValueGuard } from '@alkdev/typebox'
 import { Assert } from '../assert/index'
 
 describe('compiler/TypeCheckMembers', () => {

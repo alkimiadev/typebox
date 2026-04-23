@@ -1,4 +1,4 @@
-import { TypeRegistry } from '@sinclair/typebox'
+import { TypeRegistry } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 describe('type/registry/Type', () => {

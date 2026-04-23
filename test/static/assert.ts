@@ -1,4 +1,4 @@
-import { Static, StaticDecode, StaticEncode, TSchema } from '@sinclair/typebox'
+import { Static, StaticDecode, StaticEncode, TSchema } from '@alkdev/typebox'
 
 // ------------------------------------------------------------------
 // Symbols

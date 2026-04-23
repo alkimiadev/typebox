@@ -1,5 +1,5 @@
-import { Kind, TypeGuard, TypeRegistry } from '@sinclair/typebox'
-import { Type } from '@sinclair/typebox'
+import { Kind, TypeGuard, TypeRegistry } from '@alkdev/typebox'
+import { Type } from '@alkdev/typebox'
 import { Assert } from '../../../assert/index'
 
 describe('guard/type/TUnsafe', () => {

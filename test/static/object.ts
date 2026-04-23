@@ -1,5 +1,5 @@
 import { Expect, IsExtendsMutual } from './assert'
-import { Type, type TObject, type Static, type TNumber } from '@sinclair/typebox'
+import { Type, type TObject, type Static, type TNumber } from '@alkdev/typebox'
 {
   const T = Type.Object({
     A: Type.String(),

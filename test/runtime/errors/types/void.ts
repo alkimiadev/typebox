@@ -1,8 +1,8 @@
-import { Type } from '@sinclair/typebox'
-import { ValueErrorType } from '@sinclair/typebox/errors'
+import { Type } from '@alkdev/typebox'
+import { ValueErrorType } from '@alkdev/typebox/errors'
 import { Resolve } from './resolve'
 import { Assert } from '../../assert'
-import { TypeSystemPolicy } from '@sinclair/typebox/system'
+import { TypeSystemPolicy } from '@alkdev/typebox/system'
 
 describe('errors/type/Void', () => {
   const T = Type.Void()

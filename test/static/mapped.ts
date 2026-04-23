@@ -1,5 +1,5 @@
 import { Expect } from './assert'
-import { Static, Type } from '@sinclair/typebox'
+import { Static, Type } from '@alkdev/typebox'
 
 // prettier-ignore
 { // Generative

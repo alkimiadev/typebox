@@ -1,5 +1,5 @@
-import { Value, AssertError, ParseRegistry } from '@sinclair/typebox/value'
-import { Type, TypeGuard } from '@sinclair/typebox'
+import { Value, AssertError, ParseRegistry } from '@alkdev/typebox/value'
+import { Type, TypeGuard } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 // prettier-ignore

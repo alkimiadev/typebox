@@ -1,4 +1,4 @@
-import { Type, TTemplateLiteral, PatternNumber, PatternString, PatternBoolean } from '@sinclair/typebox'
+import { Type, TTemplateLiteral, PatternNumber, PatternString, PatternBoolean } from '@alkdev/typebox'
 import { Assert } from '../../assert/index'
 
 describe('type/template-literal/TemplateLiteralPattern', () => {

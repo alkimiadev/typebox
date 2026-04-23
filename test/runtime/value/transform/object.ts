@@ -1,9 +1,9 @@
 import * as Encoder from './_encoder'
 import { Assert } from '../../assert'
 
-import { TypeSystemPolicy } from '@sinclair/typebox/system'
-import { Value } from '@sinclair/typebox/value'
-import { Type } from '@sinclair/typebox'
+import { TypeSystemPolicy } from '@alkdev/typebox/system'
+import { Value } from '@alkdev/typebox/value'
+import { Type } from '@alkdev/typebox'
 
 // prettier-ignore
 describe('value/transform/Object', () => {
