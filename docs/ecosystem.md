@@ -1,4 +1,4 @@
-[Overview](./overview.md) | [Installation](./installation.md) | [Usage](./usage.md) | [Types](./types/) | [Values](./values/) | [Syntax](./syntax/) | [TypeRegistry](./type-registry.md) | [TypeCheck](./type-check.md)
+[Home](../readme.md) | [Installation](./installation.md) | [Usage](./usage.md) | [Types](./types/) | [Values](./values/) | [Syntax](./syntax/) | [TypeRegistry](./type-registry.md) | [TypeCheck](./type-check.md)
 
 # Ecosystem
 
@@ -25,16 +25,10 @@ The following is a list of community packages that offer general tooling, extend
 | [typebox-form-parser](https://github.com/jtlapp/typebox-form-parser)                                           | Parses form and query data based on TypeBox schemas                                                       |
 | [typebox-schema-faker](https://github.com/iam-medvedev/typebox-schema-faker)                                   | Generate fake data from TypeBox schemas for testing, prototyping and development                          |
 
-## TypeBox Workbench
-
-TypeBox offers a web based code generation tool that can convert TypeScript types into TypeBox types as well as several other ecosystem libraries.
-
-[TypeBox Workbench Link Here](https://git.alk.dev/alkdev/typebox/)
-
 ## TypeBox Codegen
 
 TypeBox provides a code generation library that can be integrated into toolchains to automate type translation between TypeScript and TypeBox. This library also includes functionality to transform TypeScript types to other ecosystem libraries.
 
-[TypeBox Codegen Link Here](https://git.alk.dev/alkdev/typebox-codegen)
+[@alkdev/typebox-codegen](https://git.alk.dev/alkdev/typebox-codegen)
 
 Back to [Home](../readme.md)
